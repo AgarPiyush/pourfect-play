@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "scope": "./",
+  "name": "Pourfect: Fill the Cup Game",
+  "short_name": "Pourfect",
+  "description": "Relaxing offline pouring game! Fill the cup with chai, coffee, juice, coconut water & shikanji right to the line.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B121D",
+  "theme_color": "#0B121D",
+  "categories": ["games", "casual"],
+  "icons": [
+    {
+      "src": "./app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
